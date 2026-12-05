@@ -2,6 +2,12 @@
 
 The history of the previous Relic (the desktop launcher, versions up to 0.6.x) is in the `legacy` branch.
 
+## 1.3.0 — Game search and rakun 0.5.0
+
+### Added
+
+- rakun 0.5.0 (the interface and the rakun inside the AppImage): live search bar to filter the game library, opened from the header button, `/` on keyboard, or `L2` on a controller.
+
 ## 1.2.2 — rakun 0.4.3
 
 ### Fixed
